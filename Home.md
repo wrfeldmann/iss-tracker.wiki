@@ -9,7 +9,7 @@ On the Raspberry Pi you have to run it as root to get access to the proper pins 
 
 It was written using Python3.9.10. I typically create individual python virtual environments for all of my projects so you might consider doing that as well.
 
-The WS2812b led strip is connected to the Raspberry Pi on pin GPIO 18 (green) and GND. The ground (blsck) is also connect to the ground on the 5V power supply along with the power (red).
+The WS2812b led strip is connected to the Raspberry Pi on pin GPIO 18 (green) and GND. The ground (black) is also connect to the ground on the 5V power supply along with the power (red).
 
 Eventually I'll put some photos on here so you can see the setup.
 
