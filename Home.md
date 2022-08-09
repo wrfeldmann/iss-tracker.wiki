@@ -19,4 +19,4 @@ To run the ISS tracker requires 2 command line parameters
 
 ./iss-tracker.py --latitude <latitude of your location as a float> --longitude <longitude of your location as a float>
 
-There is a iss-tracker.service file included.  Put this in the proper location <i'll get that here at some point> and it should just start at reboot.  Of course, you can then control it using systemctl status iss-tracker.service (or whatever the command is. i'll again provide more information as to the exact commands when I get my new raspberry pi up and running the project.)
+There is a iss-tracker.service file included.  Put this in the proper location, /etc/systemd/system/.iss-tracker.service, and it should just start at reboot.  Of course, you can check the status using systemctl status iss-tracker.service 
