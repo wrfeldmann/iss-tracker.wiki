@@ -17,6 +17,6 @@ I did this project so I could light up a Lego ISS model when the ISS is close by
 
 To run the ISS tracker requires 2 command line parameters
 
-./iss-tracker.py --latitude <latitude of your location as a float> --longitude <longitude of your location as a float>
+./iss-tracker.py --latitude <latitude of your location as a float> --longitude <longitude of your location as a float> --radius <distance in miles to use for "overhead">
 
 There is a iss-tracker.service file included.  Put this in the proper location, /etc/systemd/system/.iss-tracker.service, and it should just start at reboot.  Of course, you can check the status using systemctl status iss-tracker.service 
